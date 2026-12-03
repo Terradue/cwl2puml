@@ -2,7 +2,12 @@
 
 `cwl2puml` converts Common Workflow Language (CWL) workflows into PlantUML
 source and optionally PNG or SVG images. Use it through the transpiler-mate
-command-line runtime or directly from Python. Python 3.10 or later is required.
+command-line runtime or directly from Python. Python 3.11 or later is required.
+
+!!! important "Python version support"
+
+    Starting with version 0.50.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
 
 Choose a starting point according to what you need:
 
