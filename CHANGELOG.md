@@ -19,6 +19,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+## [0.50.0] - 2026-12-03
+
+### Changed
+
+- Bump the package minor version from 0.49.1 to 0.50.0.
+- Require Python 3.11 or newer, remove the Python 3.10 classifier, and add the Python 3.15 classifier.
+- Set the Hatch test matrix and package workflow Python matrix to Python 3.11–3.15.
+- Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
+- Document Python version support in the README and documentation landing page with notices for version 0.50.0.
+
 ## [0.49.1] - 2026-09-27
 
 ### Changed

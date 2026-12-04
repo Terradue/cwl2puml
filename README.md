@@ -10,6 +10,10 @@
 It provides a Python API and a transpiler-mate plugin that write PlantUML source
 and optionally render PNG or SVG images through a PlantUML server.
 
+> [!IMPORTANT]
+> Starting with version 0.50.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Supported Diagrams
 
 `activity`, `component`, `class`, `sequence`, `state`,
