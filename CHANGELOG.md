@@ -29,6 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
 - Document Python version support in the README and documentation landing page with notices for version 0.50.0.
 
+### Fixed
+
+- added missing `@enduml` in class diagram template [52](https://github.com/transpiler-mate/cwl2puml/issues/52)
+
 ## [0.49.1] - 2026-09-27
 
 ### Changed
