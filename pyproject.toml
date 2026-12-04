@@ -13,7 +13,7 @@
 # limitations under the License.
 
 [build-system]
-requires = ["hatchling>=1.32.4"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -46,12 +46,12 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-  "cwl2ogc>=0.22.1",
+  "cwl2ogc>=0.23.0",
   "Jinja2==3.1.6",
   "loguru==0.7.3",
   "plantuml==0.3.0",
   # plantuml imports six but does not declare it as a dependency.
-  "six>=1.16.0",
+  "six>=1.17.0",
   "requests",
   "transpiler-mate-api>=1.1.0",
 ]
@@ -133,9 +133,9 @@ exclude_lines = [
 [tool.hatch.envs.test]
 skip-install = false
 dependencies = [
-  "cwl-loader>=0.27.0",
+  "cwl-loader>=0.29.0",
   "click>=8.4.2,<9",
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
   "pytest-cov>=7.1.0,<8",
 ]
 
@@ -169,13 +169,13 @@ xfail_strict = true
 [tool.hatch.envs.dev]
 skip-install = false
 dependencies = [
-  "mypy>=2.3.0",
+  "mypy>=2.4.1",
   "types-jsonschema>=4.26.0.20260518",
-  "ruff>=0.16.0",
+  "ruff>=0.17.6",
   "bandit>=1.9.4",
-  "cwl-loader>=0.27.0",
+  "cwl-loader>=0.29.0",
   "click>=8.4.2,<9",
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
 ]
 
 # ---------------------------------------------------------------------------
@@ -322,8 +322,8 @@ check = [
 # Preserve editable-install test extras and uv's local wheel resolution.
 [project.optional-dependencies]
 test = [
-  "cwl-loader>=0.27.0",
+  "cwl-loader>=0.29.0",
   "click>=8.4.2,<9",
-  "pytest>=9.1.1,<10",
+  "pytest>=9.2.0,<10",
   "pytest-cov>=7.1.0,<8"
 ]
