@@ -131,3 +131,5 @@ package "{% if workflow.label %}{{ workflow.label }}{% else %}{{ workflow.id }}{
 
     {{ serialize_workflow(process) }}
 {% endif %}
+
+@enduml

@@ -94,6 +94,26 @@ class Testloading(TestCase):
 
 
 class TestHelpers(TestCase):
+    def test_diagrams_have_matching_start_and_end_markers(self) -> None:
+        workflow = Workflow(id="main", inputs=[], outputs=[], steps=[])
+        json_diagrams = {DiagramType.OGC_PROCESSES_INPUTS, DiagramType.OGC_PROCESSES_OUTPUTS}
+
+        for diagram_type in DiagramType:
+            with self.subTest(diagram_type=diagram_type):
+                output = StringIO()
+                to_puml(
+                    cwl_document={"main": workflow},
+                    workflow_id="main",
+                    diagram_type=diagram_type,
+                    output_stream=output,
+                )
+
+                rendered = output.getvalue()
+                marker_suffix = "json" if diagram_type in json_diagrams else "uml"
+                self.assertEqual(rendered.count(f"@start{marker_suffix}"), 1)
+                self.assertEqual(rendered.count(f"@end{marker_suffix}"), 1)
+                self.assertTrue(rendered.rstrip().endswith(f"@end{marker_suffix}"))
+
     def test_to_puml_name(self) -> None:
         self.assertEqual(cwl2puml._to_puml_name("a-b/c"), "a_b_c")
 
